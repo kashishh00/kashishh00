@@ -67,7 +67,7 @@ A cross-platform e-commerce mobile application featuring product browsing and sh
 ## 📫 Connect With Me
 
 - **Email:** kashishmahajan461@gmail.com
-- **GitHub:** [@kashishb00](https://github.com/kashishb00)
+- **GitHub:** [@kashishh00](https://github.com/kashishh00)
 - **Location:** India
 
 ---
