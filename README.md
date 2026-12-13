@@ -61,3 +61,15 @@ A cross-platform e-commerce mobile application featuring product browsing and sh
 - Designed a user-friendly mobile interface.
 
 **Technologies:** React Native, JavaScript
+
+---
+
+## 📫 Connect With Me
+
+- **Email:** kashishmahajan461@gmail.com
+- **GitHub:** [@kashishb00](https://github.com/kashishb00)
+- **Location:** India
+
+---
+
+⭐ Thanks for visiting my profile!
