@@ -30,3 +30,34 @@ Python programming, and Artificial Intelligence.
 ### Tools
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. ResAn – AI Resume Analyzer
+A web-based application that analyzes resumes and provides feedback on skills, keywords, and overall resume quality.
+
+- Developed backend functionality using Python.
+- Integrated MySQL for database management.
+- Created a user interface using HTML and CSS.
+
+**Technologies:** Python, MySQL, HTML, CSS
+
+### 2. Anti-Spam and Anti-Phishing Detection System
+A machine learning-based application designed to identify spam messages and potentially malicious URLs.
+
+- Implemented TF-IDF vectorization and Naive Bayes classification.
+- Applied NLP preprocessing techniques.
+- Developed a Flask-based interface for threat detection.
+
+**Technologies:** Python, Flask, Machine Learning, NLP
+
+### 3. E-Commerce Mobile Application
+A cross-platform e-commerce mobile application featuring product browsing and shopping cart management.
+
+- Developed using React Native.
+- Implemented product browsing functionality.
+- Designed a user-friendly mobile interface.
+
+**Technologies:** React Native, JavaScript
